@@ -1,0 +1,18 @@
+{
+  "name": "mini_vcs",
+  "version": "1.0.0",
+  "main": "groot.mjs",
+  "scripts": {
+    "groot": "node groot.mjs",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "chalk": "^5.5.0",
+    "commander": "^14.0.0",
+    "diff": "^8.0.2"
+  }
+}
